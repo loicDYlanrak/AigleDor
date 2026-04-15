@@ -1,0 +1,71 @@
+:root {
+    --primary: #8C0821;
+    --secondary: #BF7E8A;
+    --accent1: #D9731A;
+    --accent2: #BF471B;
+    --neutral: #F2F2F2;
+}
+
+body {
+    background-color: var(--neutral);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.text-primary {
+    color: var(--primary) !important;
+}
+
+.text-secondary {
+    color: var(--secondary) !important;
+}
+
+.bg-primary {
+    background-color: var(--primary) !important;
+}
+
+.bg-secondary {
+    background-color: var(--secondary) !important;
+}
+
+.btn-primary {
+    background-color: var(--primary);
+    border-color: var(--primary);
+}
+
+.btn-primary:hover {
+    background-color: #6a0619;
+    border-color: #6a0619;
+}
+
+.btn-accent {
+    background-color: var(--accent1);
+    border-color: var(--accent1);
+    color: white;
+}
+
+.btn-accent:hover {
+    background-color: var(--accent2);
+    border-color: var(--accent2);
+    color: white;
+}
+
+.card {
+    border: none;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(191, 126, 138, 0.05);
+}
+
+.table-hover tbody tr:hover {
+    background-color: rgba(217, 115, 26, 0.1);
+}
+
+.footer {
+    background-color: white;
+}
+
+.sidebar {
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+}

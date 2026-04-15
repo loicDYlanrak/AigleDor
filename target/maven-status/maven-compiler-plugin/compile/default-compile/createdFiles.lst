@@ -1,0 +1,16 @@
+com\aigledor\dao\CatAgeDAO.class
+com\aigledor\dao\ProduitDAO.class
+com\aigledor\model\CatAge.class
+com\aigledor\config\DatabaseConnection.class
+com\aigledor\dao\ModeleDAO.class
+com\aigledor\dao\GenreDAO.class
+com\aigledor\controller\CouleurController.class
+com\aigledor\model\Couleur.class
+com\aigledor\config\EnvLoader.class
+com\aigledor\model\Modele.class
+com\aigledor\controller\GenreController.class
+com\aigledor\controller\ProduitController.class
+com\aigledor\model\Genre.class
+com\aigledor\controller\ModeleController.class
+com\aigledor\model\Produit.class
+com\aigledor\dao\CouleurDAO.class
